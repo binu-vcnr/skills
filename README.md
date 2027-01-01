@@ -28,6 +28,13 @@ the two differ.
 
 ## Install
 
+**Easiest:** open Claude Code on the machine and say: *"Install the VCNR skills: follow SKILL-INSTALL.md in
+github.com/binu-vcnr/skills"* (or, after cloning, *"follow SKILL-INSTALL.md"*). It is a step-by-step runbook for
+Claude: clone or update, run the right installer for the operating system, verify, and report. The same file covers
+later syncs.
+
+**By hand:**
+
 Claude Code loads a skill from `~/.claude/skills/<name>/SKILL.md` (personal, every project) or from a project's
 `.claude/skills/<name>/SKILL.md` (that repository only). The installers link this repo into your personal skills, so a
 `git pull` updates them. Anything already at the destination is moved to a backup folder, never deleted.
