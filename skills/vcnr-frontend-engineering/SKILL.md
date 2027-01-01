@@ -115,8 +115,11 @@ where it differs. Library names below are examples only.
 - Offline first where the project needs it: a local database (e.g. SQLite
   through the stack's binding, WatermelonDB, Drift, Room, Core Data), a write
   queue synced when online, explicit conflict rules, PII encrypted at rest.
-- Server-driven UI where the project uses it: versioned JSON screens rendered
-  from a component registry; writes still through normal REST endpoints.
+- Server-driven UI is the default mobile architecture: versioned screen
+  documents rendered from a component registry, writes still through the normal
+  API. The full rules (shell, negotiation, what stays native, platform
+  conventions, releases) are in `vcnr-mobile`; mobile tests in
+  `vcnr-mobile-testing`.
 - Know your runtime's limits: check that features such as Unicode property
   regex classes (`\p{L}`) are supported by the JS engine (Hermes lacks them) or
   platform in use; animate only transform and opacity; test on a real device,

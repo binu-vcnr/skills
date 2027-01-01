@@ -19,6 +19,11 @@ the two differ.
 | Domain | `vcnr-india-gst` | GST, GSTIN, tax invoices, returns |
 | Domain | `vcnr-pii-compliance` | personal data under the DPDP Act and GDPR: consent, children, export, erasure, retention |
 | Domain | `vcnr-payments` | gateways, checkout, webhooks, refunds, payouts, ledgers, reconciliation |
+| Mobile | `vcnr-mobile` | Android and iOS apps: server-driven UI architecture, what stays native, platform design conventions, offline sync, security, releases and over-the-air updates |
+| Mobile | `vcnr-mobile-testing` | mobile test layers and release gates: contract tests across app versions, device matrix, offline, permissions, lifecycle, accessibility, performance |
+| Data | `vcnr-analytics` | analytics and intelligence: global search, chatbot (asked first), RAG and vectors, dashboards, recommendations, forecasts, the daily Intelli-planner |
+| Data | `vcnr-reporting` | reports and exports: date range and filters, pagination with full totals, Excel and PDF, views and rollups for speed |
+| Data | `vcnr-setup-templates` | zero-data setup: standard data packs, setup wizard, Excel import templates for every master |
 | Delivery | `vcnr-video-production` | narrated demo and training videos recorded from the running product |
 
 ## Install

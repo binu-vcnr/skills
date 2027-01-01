@@ -30,6 +30,11 @@ This file is the hub. Read the layer skills for the work in hand:
 | Domain | `vcnr-india-gst` | GST, GSTIN, tax invoices, returns |
 | Domain | `vcnr-pii-compliance` | personal data, consent, children, export, erasure |
 | Domain | `vcnr-payments` | gateways, webhooks, refunds, payouts, reconciliation |
+| Mobile | `vcnr-mobile` | any Android or iOS app work: server-driven UI shell and registry, native-only features, platform conventions, offline sync, releases and over-the-air updates |
+| Mobile | `vcnr-mobile-testing` | mobile tests and release gates: contract tests across app versions, device matrix, offline, permissions, lifecycle, TalkBack and VoiceOver |
+| Data | `vcnr-analytics` | analytics, insights or AI: global search, chatbot (ask first), RAG and vectors, dashboards, recommendations, forecasts, the Intelli-planner |
+| Data | `vcnr-reporting` | any report or export: date range and filters, pagination with full totals, Excel and PDF, views and rollups |
+| Data | `vcnr-setup-templates` | masters, imports, seed data, setup wizard: standard data packs, Excel import templates, validate-preview-commit |
 | Delivery | `vcnr-video-production` | narrated demo and training videos recorded from the product: script shape, voice, sync proof, toolchain setup, long batches |
 
 ## 1. The standards

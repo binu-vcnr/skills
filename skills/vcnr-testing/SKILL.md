@@ -8,7 +8,8 @@ description: VCNR's testing rules for every project on any tech stack, from unit
 Every change goes through the layers **in this order**; each answers a different
 question and none replaces another. The rules hold on every stack; the project's
 own CLAUDE.md or project skill names the tools and commands and wins where it
-differs. Tools below are examples only.
+differs. Tools below are examples only. Android and iOS apps add the layers,
+device matrix and release gates in `vcnr-mobile-testing`.
 
 | Layer | Question | Example tools (pick the stack's own) |
 |---|---|---|
