@@ -13,7 +13,11 @@ check in a line or two, and stop and report if a step fails.
 - On Windows use the PowerShell installer (`install.ps1`), never `install.sh`: in Git Bash `ln -s` silently makes
   copies, so later updates would not reach the skills.
 - Never write credentials into files or commands. If GitHub asks for a sign-in, let the user complete it.
-- Change only the config folder's `skills/` entries named `vcnr-*` and the clone folder. Nothing else.
+- **Add alongside, never replace.** Many people already have their own skills. Change only the `skills/` entries
+  named `vcnr-*` and the clone folder. Every other skill, the user's `CLAUDE.md`, settings and plugins stay exactly
+  as they are.
+- If a `vcnr-*` folder already exists and is **not** a link from an earlier install (the user's own copy), ask the
+  user before the installer moves it to the backup folder.
 
 ## Step 1. Check the machine
 
@@ -29,6 +33,9 @@ claude --version
 - The config folder Claude uses: `$CLAUDE_CONFIG_DIR` if set, otherwise `~/.claude` (Windows:
   `%USERPROFILE%\.claude`). If it does not exist yet, create it.
 - If the user has more than one Claude config folder (a second account), ask which ones to install into.
+- **Record the skills already there** before changing anything, and show the user the list:
+  `ls -la <config>/skills` (PowerShell: `Get-ChildItem <config>\skills | Select-Object Name, LinkType`).
+  Note any `vcnr-*` entry that is a real folder rather than a link (see the rules above).
 
 ## Step 2. Get or update the repo
 
@@ -97,6 +104,8 @@ Expected:
   on Windows, `->` on macOS and Linux) pointing into the clone.
 - Each `SKILL.md` starts with `---` and `name: vcnr-...`.
 - No `.vcnr-skills-backup-*` folder inside `skills/` (a backup there would load as duplicate skills).
+- **Every skill that was there before and is not named `vcnr-*` is still there, unchanged** (compare with the list
+  from Step 1). If anything else changed, stop and tell the user.
 
 Then tell the user to **start a new Claude Code session** (skills load at start); `/skills` in it lists the
 `vcnr-*` skills.
